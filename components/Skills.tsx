@@ -30,6 +30,7 @@ export default function Skills() {
         { name: "Node.js & Express.js", level: "Intermediate", percentage: "w-[75%]" },
          { name: "Rest Api & Postman", level: "Intermediate", percentage: "w-[75%]" },
         { name: "Linux SysAdmin & Docker", level: "Intermediate", percentage: "w-[50%]" },
+        { name: "Git & GitHub", level: "Advanced", percentage: "w-[85%]" },
       ],
     },
   ];
