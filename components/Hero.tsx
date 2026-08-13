@@ -33,7 +33,7 @@ export default function Hero() {
           </a>
           <a
             href="/resume.pdf" 
-            download="My_Resume.pdf" 
+            download="Yati_Resume.pdf" 
             className="w-full sm:w-auto text-center px-6 py-3 rounded-xl bg-blue-500 dark:bg-linear-to-br from-indigo-950 via-purple-700 to-blue-900 text-white hover:bg-blue-700 font-medium transform hover:-translate-y-0.5 active:scale-95 transition-all duration-200 shadow-sm"
           >
             Download CV
